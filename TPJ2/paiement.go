@@ -1,5 +1,7 @@
 package main
 
+//KALUZNY Adrien M2 IW 2026
+
 import (
 	"fmt"
 	"math"
